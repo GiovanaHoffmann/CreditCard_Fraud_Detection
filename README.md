@@ -6,11 +6,6 @@ Este projeto tem como objetivo identificar transações fraudulentas em um datas
 
 **Dataset utilizado:** [Kaggle - Credit Card Fraud Detection](https://www.kaggle.com/mlg-ulb/creditcardfraud)
 
-**Por que escolhi este projeto?**
-- É um problema do mundo real com aplicação prática
-- Me permite explorar técnicas para lidar com dados desbalanceados
-- Me desafia a pensar nas métricas mais adequadas para avaliação
-
 ## 🚀 Como Executar o Projeto
 
 ### Pré-requisitos
